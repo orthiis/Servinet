@@ -9,7 +9,8 @@
 ![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB-4479A1?logo=mysql&logoColor=white)
 ![Groq](https://img.shields.io/badge/IA-Groq%20%C2%B7%20Llama%203.3-F55036)
-![Status](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
+![Versión](https://img.shields.io/github/v/release/orthiis/Servinet?label=versi%C3%B3n)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green)
 
 </div>
 
@@ -92,6 +93,8 @@ servinet/
 
 ## Objetivos futuros
 
+Resumen de los próximos pasos. El plan detallado por versiones está en el [ROADMAP](ROADMAP.md).
+
 - [ ] Facturación electrónica e-CF completa con la DGII (firma digital y envío)
 - [ ] Portal del cliente para consultar el estado de su reparación
 - [ ] Notificaciones por WhatsApp y correo al cambiar el estado de una orden
@@ -105,7 +108,15 @@ servinet/
 
 - Las credenciales (base de datos y API de IA) se leen únicamente del archivo `.env`, que está excluido del repositorio.
 - Contraseñas almacenadas con `password_hash` (bcrypt) y consultas con PDO preparadas.
-- Si encuentras un problema de seguridad, repórtalo de forma privada abriendo un *security advisory* en este repositorio.
+- Si encuentras un problema de seguridad, repórtalo de forma privada siguiendo [SECURITY.md](SECURITY.md).
+
+## Contribuir
+
+¡Las contribuciones son bienvenidas! Lee [CONTRIBUTING.md](CONTRIBUTING.md) para preparar tu entorno y enviar cambios.
+
+## Licencia
+
+Distribuido bajo la [licencia MIT](LICENSE).
 
 ## Autor
 
