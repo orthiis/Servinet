@@ -1,0 +1,19 @@
+# Credenciales y variables de entorno (NUNCA subir)
+.env
+.env.*
+!.env.example
+*.bak
+
+# Volcados de base de datos reales (solo se publica database/servinet_demo.sql)
+*.sql
+!database/servinet_demo.sql
+
+# Archivos generados / del servidor
+vendor/
+cache/*.cache
+cgi-bin/
+assets/uploads/*
+!assets/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
