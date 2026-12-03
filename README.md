@@ -76,15 +76,19 @@ servinet/
 
 ## Capturas de pantalla
 
-<!-- Agrega las imágenes en docs/screenshots/ con estos nombres -->
+> Capturas tomadas con la base de datos de demostración (datos ficticios).
 
 | Inicio de sesión | Panel principal |
 |---|---|
 | ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
 
-| Punto de venta | Reparaciones | Asistente IA |
-|---|---|---|
-| ![POS](docs/screenshots/pos.png) | ![Reparaciones](docs/screenshots/reparaciones.png) | ![Asistente IA](docs/screenshots/asistente-ia.png) |
+| Punto de venta | Reparaciones |
+|---|---|
+| ![POS](docs/screenshots/pos.png) | ![Reparaciones](docs/screenshots/reparaciones.png) |
+
+| Inventario | Asistente IA |
+|---|---|
+| ![Inventario](docs/screenshots/inventario.png) | ![Asistente IA](docs/screenshots/asistente-ia.png) |
 
 ## Objetivos futuros
 
