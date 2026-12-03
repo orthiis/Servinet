@@ -17,3 +17,6 @@ assets/uploads/*
 *.log
 .DS_Store
 Thumbs.db
+
+# Documentos personales / notas
+*.docx
